@@ -1,0 +1,6 @@
+{
+  "name": "CinaTrading | Global Trading Platform",
+  "description": "Independent multi-asset brokerage technology platform featuring a simulated trading terminal, client portal, admin compliance console, interactive sandbox API documentation, and responsive mobile views.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

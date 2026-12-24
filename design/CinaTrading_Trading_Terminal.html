@@ -1,0 +1,899 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CinaTrading | Global Trading Platform — Trading Terminal</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="a2daa5632bff158e===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#D97707',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'warning': '#904D00',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FFEDE3',
+        'on-warning-container': '#6E3900',
+        'light-primary': '#00652C',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#15803D',
+        'light-on-primary-container': '#D3FFD5',
+        'light-secondary': '#904D00',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FE932C',
+        'light-on-secondary-container': '#663500',
+        'light-tertiary': '#97344A',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#B64C62',
+        'light-on-tertiary-container': '#FFF1F1',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F7FAF8',
+        'light-on-background': '#181C1B',
+        'light-surface': '#F7FAF8',
+        'light-surface-dim': '#D7DBD9',
+        'light-surface-bright': '#F7FAF8',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F1F4F2',
+        'light-surface-container': '#EBEFED',
+        'light-surface-container-high': '#E6E9E7',
+        'light-surface-container-highest': '#E0E3E1',
+        'light-on-surface': '#181C1B',
+        'light-surface-variant': '#DAE6D7',
+        'light-on-surface-variant': '#3F493F',
+        'light-outline': '#6F7A6E',
+        'light-outline-variant': '#BECABC',
+        'light-inverse-surface': '#2D3130',
+        'light-inverse-on-surface': '#EEF1EF',
+        'light-inverse-primary': '#79DB8D',
+        'dark-primary': '#79DB8D',
+        'dark-on-primary': '#003916',
+        'dark-primary-container': '#15803D',
+        'dark-on-primary-container': '#D3FFD5',
+        'dark-secondary': '#FFB77D',
+        'dark-on-secondary': '#4D2600',
+        'dark-secondary-container': '#D97707',
+        'dark-on-secondary-container': '#3C1C00',
+        'dark-tertiary': '#FFB2BD',
+        'dark-on-tertiary': '#630A25',
+        'dark-tertiary-container': '#B64C62',
+        'dark-on-tertiary-container': '#FFF1F1',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#101413',
+        'dark-on-background': '#E0E3E1',
+        'dark-surface': '#101413',
+        'dark-surface-dim': '#101413',
+        'dark-surface-bright': '#363A39',
+        'dark-surface-container-lowest': '#0B0F0E',
+        'dark-surface-container-low': '#181C1B',
+        'dark-surface-container': '#1C201F',
+        'dark-surface-container-high': '#272B2A',
+        'dark-surface-container-highest': '#313635',
+        'dark-on-surface': '#E0E3E1',
+        'dark-surface-variant': '#3F493F',
+        'dark-on-surface-variant': '#BECABC',
+        'dark-outline': '#889487',
+        'dark-outline-variant': '#3F493F',
+        'dark-inverse-surface': '#E0E3E1',
+        'dark-inverse-on-surface': '#2D3130',
+        'dark-inverse-primary': '#006D30',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '2px',
+        'DEFAULT': '2px',
+        'md': '4px',
+        'lg': '6px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '20px',
+        'section': '24px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Space Grotesk"', 'sans-serif'],
+        'headline': ['"Space Grotesk"', 'sans-serif'],
+        'title': ['"Space Grotesk"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Space Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['18px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['15px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'mono-lg': ['18px', { lineHeight: '24px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'mono-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.1px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '80ms',
+        'surface-enter': '180ms',
+        'surface-exit': '120ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col bg-light-surface">
+
+    <!-- Top Application Header -->
+    <header class="bg-light-surface-container-lowest border-b border-light-outline-variant px-gutter-xl py-gutter-md">
+      <div class="max-w-[1440px] mx-auto flex flex-wrap items-center justify-between gap-gutter-lg">
+        <!-- Brand & Primary Nav -->
+        <div class="flex items-center gap-section">
+          <a href="#" class="flex items-center gap-gutter-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary rounded-sm">
+            <div class="w-8 h-8 rounded-sm bg-light-primary flex items-center justify-center text-light-on-primary">
+              <span class="material-symbols-outlined text-headline-md" aria-hidden="true">query_stats</span>
+            </div>
+            <div class="flex flex-col">
+              <span data-design-text-token="title-md" class="font-headline text-title-md text-light-on-surface leading-none">CinaTrading</span>
+              <span data-design-text-token="label-sm" class="font-body text-label-sm text-light-on-surface-variant">Trade Smarter. Trade Globally.</span>
+            </div>
+          </a>
+
+          <nav aria-label="Ecosystem workspaces" class="hidden md:flex items-center gap-gutter-xs border-l border-light-outline-variant pl-gutter-lg">
+            <a href="#" aria-current="page" class="px-gutter-md py-gutter-xs rounded-sm bg-light-surface-variant text-light-primary border border-light-outline-variant">
+              <span data-design-text-token="label-lg" class="font-body text-label-lg">Trading Terminal</span>
+            </a>
+            <a href="#" class="px-gutter-md py-gutter-xs rounded-sm text-light-on-surface-variant hover:text-light-on-surface hover:bg-light-surface-container-low transition-colors duration-state-change">
+              <span data-design-text-token="label-lg" class="font-body text-label-lg">Client Portal</span>
+            </a>
+            <a href="#" class="px-gutter-md py-gutter-xs rounded-sm text-light-on-surface-variant hover:text-light-on-surface hover:bg-light-surface-container-low transition-colors duration-state-change">
+              <span data-design-text-token="label-lg" class="font-body text-label-lg">Admin Console</span>
+            </a>
+            <a href="#" class="px-gutter-md py-gutter-xs rounded-sm text-light-on-surface-variant hover:text-light-on-surface hover:bg-light-surface-container-low transition-colors duration-state-change">
+              <span data-design-text-token="label-lg" class="font-body text-label-lg">API Docs</span>
+            </a>
+          </nav>
+        </div>
+
+        <!-- Execution Mode & Account Context -->
+        <div class="flex flex-wrap items-center gap-gutter-md">
+          <!-- COMPONENT: badge-warning -->
+          <span data-component-id="badge-warning" data-component-type="badge" data-component-variant="warning" role="status" class="inline-flex items-center gap-1.5 px-2 py-1 rounded-sm bg-warning-container text-on-warning-container border border-light-outline-variant">
+            <span class="material-symbols-outlined text-body-sm" aria-hidden="true">science</span>
+            <span data-design-text-token="label-sm" class="font-body text-label-sm uppercase tracking-wider">Demo / Simulated Execution</span>
+          </span>
+
+          <div class="flex items-center gap-gutter-sm px-gutter-md py-gutter-xs rounded-sm bg-light-surface-container-low border border-light-outline-variant">
+            <!-- COMPONENT: badge-dot -->
+            <span data-component-id="badge-dot" data-component-type="badge" data-component-variant="dot" role="status" aria-label="Simulated feed connected" class="inline-block w-2 h-2 rounded-full bg-success"></span>
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm tabular-nums text-light-on-surface">DEMO-USD-100K</span>
+            <span data-design-text-token="label-sm" class="font-body text-label-sm text-light-on-surface-variant">Sandbox</span>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Portfolio & Risk Margin Strip -->
+    <section aria-label="Simulated account margin summary" class="bg-light-surface-container-low border-b border-light-outline-variant px-gutter-xl py-gutter-md">
+      <div class="max-w-[1440px] mx-auto grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-gutter-lg items-center">
+        <div class="flex flex-col gap-0.5">
+          <span data-design-text-token="label-sm" class="font-body text-label-sm text-light-on-surface-variant">Simulated Balance</span>
+          <span id="acct-balance" data-design-text-token="mono-md" class="font-mono text-mono-md tabular-nums text-light-on-surface font-bold">$100,000.00</span>
+        </div>
+        <div class="flex flex-col gap-0.5">
+          <span data-design-text-token="label-sm" class="font-body text-label-sm text-light-on-surface-variant">Account Equity</span>
+          <span id="acct-equity" data-design-text-token="mono-md" class="font-mono text-mono-md tabular-nums text-light-on-surface font-bold">$101,284.50</span>
+        </div>
+        <div class="flex flex-col gap-0.5">
+          <span data-design-text-token="label-sm" class="font-body text-label-sm text-light-on-surface-variant">Unrealized P&amp;L</span>
+          <span id="acct-pnl" data-design-text-token="mono-md" class="font-mono text-mono-md tabular-nums text-light-primary font-bold">+$1,284.50</span>
+        </div>
+        <div class="flex flex-col gap-0.5">
+          <span data-design-text-token="label-sm" class="font-body text-label-sm text-light-on-surface-variant">Used Margin</span>
+          <span id="acct-used-margin" data-design-text-token="mono-md" class="font-mono text-mono-md tabular-nums text-light-on-surface">$3,614.20</span>
+        </div>
+        <div class="flex flex-col gap-0.5">
+          <span data-design-text-token="label-sm" class="font-body text-label-sm text-light-on-surface-variant">Free Margin</span>
+          <span id="acct-free-margin" data-design-text-token="mono-md" class="font-mono text-mono-md tabular-nums text-light-on-surface">$97,670.30</span>
+        </div>
+        <div class="flex flex-col gap-0.5">
+          <span data-design-text-token="label-sm" class="font-body text-label-sm text-light-on-surface-variant">Margin Level (Stop-Out 50%)</span>
+          <div class="flex items-center gap-gutter-sm">
+            <span id="acct-margin-level" data-design-text-token="mono-md" class="font-mono text-mono-md tabular-nums text-light-primary font-bold">2,802.4%</span>
+            <span data-design-text-token="label-sm" class="font-body text-label-sm px-1.5 py-0.5 rounded-sm bg-light-surface-variant text-light-primary border border-light-outline-variant">Healthy</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Main Three-Column Terminal Workspace -->
+    <main class="flex-1 max-w-[1440px] w-full mx-auto p-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-start">
+
+      <!-- Left Column: Market Watchlist (3 cols) -->
+      <aside aria-label="Market watchlist" class="lg:col-span-3 bg-light-surface-container-lowest border border-light-outline-variant rounded-sm flex flex-col">
+        <div class="p-gutter-lg border-b border-light-outline-variant flex flex-col gap-gutter-md">
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <h2 data-design-text-token="title-md" class="font-headline text-title-md text-light-on-surface">Market Watchlist</h2>
+            <span data-design-text-token="label-sm" class="font-body text-label-sm text-light-on-surface-variant">6 Instruments</span>
+          </div>
+
+          <!-- COMPONENT: input-field-icon -->
+          <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-1 w-full">
+            <span class="sr-only">Search instruments</span>
+            <div class="relative flex items-center">
+              <span class="material-symbols-outlined text-body-md text-light-on-surface-variant absolute left-2.5 pointer-events-none" aria-hidden="true">search</span>
+              <input id="watchlist-search" type="search" placeholder="Filter EUR/USD, XAU, ES1!..." class="w-full pl-8 pr-3 py-1.5 rounded-sm bg-light-surface-container-low text-light-on-surface border border-light-outline-variant font-body text-body-md focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+            </div>
+          </label>
+
+          <!-- Product Classification Filter -->
+          <div class="flex flex-wrap items-center gap-1" role="group" aria-label="Asset class filter">
+            <button type="button" data-filter="ALL" class="filter-chip px-2 py-1 rounded-sm bg-light-primary text-light-on-primary border border-light-primary text-label-sm font-body">All</button>
+            <button type="button" data-filter="Spot FX" class="filter-chip px-2 py-1 rounded-sm bg-light-surface-container-low text-light-on-surface-variant border border-light-outline-variant hover:text-light-on-surface text-label-sm font-body">Spot FX</button>
+            <button type="button" data-filter="Rolling FX" class="filter-chip px-2 py-1 rounded-sm bg-light-surface-container-low text-light-on-surface-variant border border-light-outline-variant hover:text-light-on-surface text-label-sm font-body">Rolling FX</button>
+            <button type="button" data-filter="Futures" class="filter-chip px-2 py-1 rounded-sm bg-light-surface-container-low text-light-on-surface-variant border border-light-outline-variant hover:text-light-on-surface text-label-sm font-body">Futures</button>
+          </div>
+        </div>
+
+        <!-- Instrument Rows -->
+        <div id="watchlist-rows" class="divide-y divide-light-outline-variant">
+          <!-- Populated & interactive via JS -->
+        </div>
+
+        <div class="p-gutter-lg bg-light-surface-container-low border-t border-light-outline-variant">
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant text-pretty">
+            Deliverable Spot FX, Rolling Spot FX, and Futures are classified separately per contract specification.
+          </p>
+        </div>
+      </aside>
+
+      <!-- Center Column: Chart, Contract Specs & Blotter (6 cols) -->
+      <div class="lg:col-span-6 flex flex-col gap-gutter-lg">
+
+        <!-- Active Instrument & Chart Card -->
+        <section aria-label="Price chart and contract specifications" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-sm flex flex-col">
+          <!-- Instrument Header -->
+          <div class="p-gutter-lg border-b border-light-outline-variant flex flex-wrap items-center justify-between gap-gutter-md">
+            <div class="flex flex-col gap-1">
+              <div class="flex items-center gap-gutter-sm">
+                <h1 id="active-symbol" data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface">EUR/USD</h1>
+                <!-- COMPONENT: badge-success -->
+                <span id="active-classification" data-component-id="badge-success" data-component-type="badge" data-component-variant="success" role="status" class="inline-flex items-center gap-1 px-2 py-0.5 rounded-sm bg-light-surface-variant text-light-primary border border-light-outline-variant">
+                  <span data-design-text-token="label-sm" class="font-body text-label-sm">Spot FX</span>
+                </span>
+              </div>
+              <span id="active-description" data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Euro / US Dollar • Deliverable Spot Reference</span>
+            </div>
+
+            <div class="flex items-center gap-gutter-lg">
+              <div class="flex flex-col items-end">
+                <span data-design-text-token="label-sm" class="font-body text-label-sm text-light-on-surface-variant">Simulated Bid / Ask</span>
+                <div class="flex items-baseline gap-gutter-sm">
+                  <span id="active-bid" data-design-text-token="mono-lg" class="font-mono text-mono-lg tabular-nums text-light-on-surface">1.08420</span>
+                  <span class="text-light-on-surface-variant font-mono text-mono-md">/</span>
+                  <span id="active-ask" data-design-text-token="mono-lg" class="font-mono text-mono-lg tabular-nums text-light-primary">1.08426</span>
+                </div>
+              </div>
+              <div class="flex flex-col items-end border-l border-light-outline-variant pl-gutter-md">
+                <span data-design-text-token="label-sm" class="font-body text-label-sm text-light-on-surface-variant">24h Change</span>
+                <span id="active-change" data-design-text-token="mono-md" class="font-mono text-mono-md tabular-nums text-light-primary font-bold">+0.34%</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- COMPONENT: tabs-with-icon (Chart vs Contract Specs) -->
+          <div data-component-id="tabs-with-icon" data-component-type="tabs" data-component-variant="with-icon" class="w-full">
+            <div class="flex flex-wrap items-center justify-between border-b border-light-outline-variant bg-light-surface-container-low px-gutter-md">
+              <div role="tablist" aria-label="Instrument views" class="flex items-center gap-1">
+                <button role="tab" id="tab-charts" aria-selected="true" aria-controls="panel-charts" tabindex="0" class="inline-flex items-center gap-1.5 px-3 py-2 border-b-2 border-light-primary text-light-primary bg-light-surface-container-lowest transition-colors duration-state-change ease-state-change">
+                  <span class="material-symbols-outlined text-body-md" aria-hidden="true">candlestick_chart</span>
+                  <span data-design-text-token="label-lg" class="font-body text-label-lg">Price Chart</span>
+                </button>
+                <button role="tab" id="tab-specs" aria-selected="false" aria-controls="panel-specs" tabindex="-1" class="inline-flex items-center gap-1.5 px-3 py-2 border-b-2 border-transparent text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change ease-state-change">
+                  <span class="material-symbols-outlined text-body-md" aria-hidden="true">description</span>
+                  <span data-design-text-token="label-lg" class="font-body text-label-lg">Contract Specs</span>
+                </button>
+              </div>
+
+              <!-- Timeframe Controls -->
+              <div id="timeframe-bar" class="flex items-center gap-1 py-1.5" role="group" aria-label="Chart timeframe">
+                <button type="button" data-tf="5M" class="tf-btn px-2 py-0.5 rounded-sm text-label-sm font-mono text-light-on-surface-variant hover:bg-light-surface-container-high">5M</button>
+                <button type="button" data-tf="15M" class="tf-btn px-2 py-0.5 rounded-sm text-label-sm font-mono text-light-on-surface-variant hover:bg-light-surface-container-high">15M</button>
+                <button type="button" data-tf="1H" class="tf-btn px-2 py-0.5 rounded-sm text-label-sm font-mono bg-light-primary text-light-on-primary">1H</button>
+                <button type="button" data-tf="4H" class="tf-btn px-2 py-0.5 rounded-sm text-label-sm font-mono text-light-on-surface-variant hover:bg-light-surface-container-high">4H</button>
+                <button type="button" data-tf="1D" class="tf-btn px-2 py-0.5 rounded-sm text-label-sm font-mono text-light-on-surface-variant hover:bg-light-surface-container-high">1D</button>
+              </div>
+            </div>
+
+            <!-- Panel 1: SVG Candlestick Chart -->
+            <div role="tabpanel" id="panel-charts" aria-labelledby="tab-charts" tabindex="0" class="p-gutter-lg">
+              <div class="flex flex-wrap items-center justify-between gap-gutter-sm mb-gutter-sm">
+                <div class="flex items-center gap-gutter-md font-mono text-mono-sm tabular-nums text-light-on-surface-variant">
+                  <span>O: <strong id="ohlc-o" class="text-light-on-surface">1.08310</strong></span>
+                  <span>H: <strong id="ohlc-h" class="text-light-on-surface">1.08465</strong></span>
+                  <span>L: <strong id="ohlc-l" class="text-light-on-surface">1.08280</strong></span>
+                  <span>C: <strong id="ohlc-c" class="text-light-primary">1.08420</strong></span>
+                </div>
+                <span data-design-text-token="label-sm" class="font-mono text-mono-sm text-light-on-surface-variant">Venue: SIM-SANDBOX-01 (14ms)</span>
+              </div>
+
+              <div class="w-full border border-light-outline-variant rounded-sm bg-light-surface p-gutter-sm">
+                <svg id="candlestick-svg" viewBox="0 0 640 280" class="w-full h-auto block" role="img" aria-label="Simulated candlestick price chart"></svg>
+              </div>
+            </div>
+
+            <!-- Panel 2: Contract Specifications (Progressive Disclosure) -->
+            <div role="tabpanel" id="panel-specs" aria-labelledby="tab-specs" tabindex="0" class="p-gutter-lg" hidden>
+              <div class="grid grid-cols-2 sm:grid-cols-3 gap-gutter-lg">
+                <div class="flex flex-col gap-0.5 p-gutter-md bg-light-surface-container-low border border-light-outline-variant rounded-sm">
+                  <span data-design-text-token="label-sm" class="font-body text-label-sm text-light-on-surface-variant">Legal Classification</span>
+                  <span id="spec-class" data-design-text-token="label-lg" class="font-body text-label-lg text-light-on-surface">Deliverable Spot FX</span>
+                </div>
+                <div class="flex flex-col gap-0.5 p-gutter-md bg-light-surface-container-low border border-light-outline-variant rounded-sm">
+                  <span data-design-text-token="label-sm" class="font-body text-label-sm text-light-on-surface-variant">Contract Size (1 Lot)</span>
+                  <span id="spec-size" data-design-text-token="mono-md" class="font-mono text-mono-md tabular-nums text-light-on-surface">100,000 EUR</span>
+                </div>
+                <div class="flex flex-col gap-0.5 p-gutter-md bg-light-surface-container-low border border-light-outline-variant rounded-sm">
+                  <span data-design-text-token="label-sm" class="font-body text-label-sm text-light-on-surface-variant">Max Leverage (Demo)</span>
+                  <span id="spec-leverage" data-design-text-token="mono-md" class="font-mono text-mono-md tabular-nums text-light-on-surface">30:1 (3.33%)</span>
+                </div>
+                <div class="flex flex-col gap-0.5 p-gutter-md bg-light-surface-container-low border border-light-outline-variant rounded-sm">
+                  <span data-design-text-token="label-sm" class="font-body text-label-sm text-light-on-surface-variant">Commission Schedule</span>
+                  <span id="spec-comm" data-design-text-token="mono-md" class="font-mono text-mono-md tabular-nums text-light-on-surface">$3.50 / lot / side</span>
+                </div>
+                <div class="flex flex-col gap-0.5 p-gutter-md bg-light-surface-container-low border border-light-outline-variant rounded-sm">
+                  <span data-design-text-token="label-sm" class="font-body text-label-sm text-light-on-surface-variant">Swap Long / Short</span>
+                  <span id="spec-swap" data-design-text-token="mono-md" class="font-mono text-mono-md tabular-nums text-light-on-surface">-4.20 / +1.85 pts</span>
+                </div>
+                <div class="flex flex-col gap-0.5 p-gutter-md bg-light-surface-container-low border border-light-outline-variant rounded-sm">
+                  <span data-design-text-token="label-sm" class="font-body text-label-sm text-light-on-surface-variant">Execution Policy</span>
+                  <span data-design-text-token="label-lg" class="font-body text-label-lg text-light-on-surface">Simulated Sandbox Only</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Bottom Blotter: Positions, Working Orders & Execution Reports -->
+        <section aria-label="Trading blotter" class="w-full">
+          <!-- COMPONENT: tabs-horizontal -->
+          <div data-component-id="tabs-horizontal" data-component-type="tabs" data-component-variant="horizontal" class="w-full border border-light-outline-variant bg-light-surface-container-lowest rounded-sm">
+            <div role="tablist" aria-label="Blotter views" class="flex items-center border-b border-light-outline-variant bg-light-surface-container-low px-gutter-md gap-1 overflow-x-auto">
+              <button role="tab" id="tab-positions" aria-selected="true" aria-controls="panel-positions" tabindex="0" class="blotter-tab inline-flex items-center gap-gutter-sm px-3 py-2.5 border-b-2 border-light-primary text-light-primary bg-light-surface-container-lowest transition-colors duration-state-change whitespace-nowrap">
+                <span data-design-text-token="label-lg" class="font-body text-label-lg">Open Positions</span>
+                <!-- COMPONENT: badge-numeric -->
+                <span id="pos-count-badge" data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" class="inline-flex items-center justify-center px-1.5 py-0.5 rounded-sm bg-light-surface-container-high text-light-on-surface border border-light-outline-variant font-mono tabular-nums">
+                  <span data-design-text-token="label-sm" class="text-label-sm">3</span>
+                </span>
+              </button>
+              <button role="tab" id="tab-orders" aria-selected="false" aria-controls="panel-orders" tabindex="-1" class="blotter-tab inline-flex items-center gap-gutter-sm px-3 py-2.5 border-b-2 border-transparent text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change whitespace-nowrap">
+                <span data-design-text-token="label-lg" class="font-body text-label-lg">Working Orders</span>
+                <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" class="inline-flex items-center justify-center px-1.5 py-0.5 rounded-sm bg-light-surface-container-high text-light-on-surface border border-light-outline-variant font-mono tabular-nums">
+                  <span data-design-text-token="label-sm" class="text-label-sm">2</span>
+                </span>
+              </button>
+              <button role="tab" id="tab-executions" aria-selected="false" aria-controls="panel-executions" tabindex="-1" class="blotter-tab inline-flex items-center gap-gutter-sm px-3 py-2.5 border-b-2 border-transparent text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change whitespace-nowrap">
+                <span data-design-text-token="label-lg" class="font-body text-label-lg">Execution Reports</span>
+                <span id="exec-count-badge" data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" class="inline-flex items-center justify-center px-1.5 py-0.5 rounded-sm bg-light-surface-container-high text-light-on-surface border border-light-outline-variant font-mono tabular-nums">
+                  <span data-design-text-token="label-sm" class="text-label-sm">4</span>
+                </span>
+              </button>
+            </div>
+
+            <!-- Panel: Open Positions -->
+            <div role="tabpanel" id="panel-positions" aria-labelledby="tab-positions" tabindex="0">
+              <!-- COMPONENT: table-standard -->
+              <div data-component-id="table-standard" data-component-type="table" data-component-variant="standard" class="w-full overflow-x-auto">
+                <table class="w-full text-left border-collapse">
+                  <thead class="bg-light-surface-container-low border-b border-light-outline-variant">
+                    <tr>
+                      <th scope="col" class="px-3 py-2 text-light-on-surface-variant"><span data-design-text-token="label-md" class="font-body text-label-md">Instrument</span></th>
+                      <th scope="col" class="px-3 py-2 text-light-on-surface-variant"><span data-design-text-token="label-md" class="font-body text-label-md">Side</span></th>
+                      <th scope="col" class="px-3 py-2 text-right text-light-on-surface-variant"><span data-design-text-token="label-md" class="font-body text-label-md">Lots</span></th>
+                      <th scope="col" class="px-3 py-2 text-right text-light-on-surface-variant"><span data-design-text-token="label-md" class="font-body text-label-md">Entry</span></th>
+                      <th scope="col" class="px-3 py-2 text-right text-light-on-surface-variant"><span data-design-text-token="label-md" class="font-body text-label-md">Mark</span></th>
+                      <th scope="col" class="px-3 py-2 text-right text-light-on-surface-variant"><span data-design-text-token="label-md" class="font-body text-label-md">Unrealized P&amp;L</span></th>
+                    </tr>
+                  </thead>
+                  <tbody id="positions-tbody" class="divide-y divide-light-outline-variant">
+                    <tr class="hover:bg-light-surface-container-low transition-colors duration-state-change">
+                      <td class="px-3 py-2.5"><span data-design-text-token="label-lg" class="font-headline text-label-lg text-light-on-surface">EUR/USD</span></td>
+                      <td class="px-3 py-2.5"><span data-design-text-token="label-sm" class="font-body text-label-sm text-light-primary">BUY</span></td>
+                      <td class="px-3 py-2.5 text-right"><span data-design-text-token="mono-md" class="font-mono text-mono-md tabular-nums">1.00</span></td>
+                      <td class="px-3 py-2.5 text-right"><span data-design-text-token="mono-md" class="font-mono text-mono-md tabular-nums">1.07940</span></td>
+                      <td class="px-3 py-2.5 text-right"><span data-design-text-token="mono-md" class="font-mono text-mono-md tabular-nums">1.08420</span></td>
+                      <td class="px-3 py-2.5 text-right"><span data-design-text-token="mono-md" class="font-mono text-mono-md tabular-nums text-light-primary font-bold">+$480.00</span></td>
+                    </tr>
+                    <tr class="hover:bg-light-surface-container-low transition-colors duration-state-change">
+                      <td class="px-3 py-2.5"><span data-design-text-token="label-lg" class="font-headline text-label-lg text-light-on-surface">XAU/USD</span></td>
+                      <td class="px-3 py-2.5"><span data-design-text-token="label-sm" class="font-body text-label-sm text-light-primary">BUY</span></td>
+                      <td class="px-3 py-2.5 text-right"><span data-design-text-token="mono-md" class="font-mono text-mono-md tabular-nums">0.50</span></td>
+                      <td class="px-3 py-2.5 text-right"><span data-design-text-token="mono-md" class="font-mono text-mono-md tabular-nums">2,621.80</span></td>
+                      <td class="px-3 py-2.5 text-right"><span data-design-text-token="mono-md" class="font-mono text-mono-md tabular-nums">2,642.10</span></td>
+                      <td class="px-3 py-2.5 text-right"><span data-design-text-token="mono-md" class="font-mono text-mono-md tabular-nums text-light-primary font-bold">+$1,015.00</span></td>
+                    </tr>
+                    <tr class="hover:bg-light-surface-container-low transition-colors duration-state-change">
+                      <td class="px-3 py-2.5"><span data-design-text-token="label-lg" class="font-headline text-label-lg text-light-on-surface">USD/JPY</span></td>
+                      <td class="px-3 py-2.5"><span data-design-text-token="label-sm" class="font-body text-label-sm text-light-error">SELL</span></td>
+                      <td class="px-3 py-2.5 text-right"><span data-design-text-token="mono-md" class="font-mono text-mono-md tabular-nums">0.50</span></td>
+                      <td class="px-3 py-2.5 text-right"><span data-design-text-token="mono-md" class="font-mono text-mono-md tabular-nums">153.670</span></td>
+                      <td class="px-3 py-2.5 text-right"><span data-design-text-token="mono-md" class="font-mono text-mono-md tabular-nums">154.320</span></td>
+                      <td class="px-3 py-2.5 text-right"><span data-design-text-token="mono-md" class="font-mono text-mono-md tabular-nums text-light-error font-bold">-$210.50</span></td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+
+            <!-- Panel: Working Orders -->
+            <div role="tabpanel" id="panel-orders" aria-labelledby="tab-orders" tabindex="0" hidden>
+              <div data-component-id="table-standard" data-component-type="table" data-component-variant="standard" class="w-full overflow-x-auto">
+                <table class="w-full text-left border-collapse">
+                  <thead class="bg-light-surface-container-low border-b border-light-outline-variant">
+                    <tr>
+                      <th scope="col" class="px-3 py-2 text-light-on-surface-variant"><span data-design-text-token="label-md" class="font-body text-label-md">Order ID</span></th>
+                      <th scope="col" class="px-3 py-2 text-light-on-surface-variant"><span data-design-text-token="label-md" class="font-body text-label-md">Instrument</span></th>
+                      <th scope="col" class="px-3 py-2 text-light-on-surface-variant"><span data-design-text-token="label-md" class="font-body text-label-md">Type / Side</span></th>
+                      <th scope="col" class="px-3 py-2 text-right text-light-on-surface-variant"><span data-design-text-token="label-md" class="font-body text-label-md">Target Price</span></th>
+                      <th scope="col" class="px-3 py-2 text-right text-light-on-surface-variant"><span data-design-text-token="label-md" class="font-body text-label-md">Status</span></th>
+                    </tr>
+                  </thead>
+                  <tbody class="divide-y divide-light-outline-variant">
+                    <tr>
+                      <td class="px-3 py-2.5"><span data-design-text-token="mono-sm" class="font-mono text-mono-sm tabular-nums">SIM-ORD-8821</span></td>
+                      <td class="px-3 py-2.5"><span data-design-text-token="label-lg" class="font-headline text-label-lg">GBP/USD</span></td>
+                      <td class="px-3 py-2.5"><span data-design-text-token="label-sm" class="font-body text-label-sm text-light-primary">LIMIT BUY 0.50</span></td>
+                      <td class="px-3 py-2.5 text-right"><span data-design-text-token="mono-md" class="font-mono text-mono-md tabular-nums">1.26400</span></td>
+                      <td class="px-3 py-2.5 text-right"><span data-design-text-token="label-sm" class="font-body text-label-sm text-light-on-surface-variant">Working</span></td>
+                    </tr>
+                    <tr>
+                      <td class="px-3 py-2.5"><span data-design-text-token="mono-sm" class="font-mono text-mono-sm tabular-nums">SIM-ORD-8819</span></td>
+                      <td class="px-3 py-2.5"><span data-design-text-token="label-lg" class="font-headline text-label-lg">ES1!</span></td>
+                      <td class="px-3 py-2.5"><span data-design-text-token="label-sm" class="font-body text-label-sm text-light-error">STOP SELL 1.00</span></td>
+                      <td class="px-3 py-2.5 text-right"><span data-design-text-token="mono-md" class="font-mono text-mono-md tabular-nums">5,960.00</span></td>
+                      <td class="px-3 py-2.5 text-right"><span data-design-text-token="label-sm" class="font-body text-label-sm text-light-on-surface-variant">Working</span></td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+
+            <!-- Panel: Execution Reports -->
+            <div role="tabpanel" id="panel-executions" aria-labelledby="tab-executions" tabindex="0" hidden>
+              <div data-component-id="table-standard" data-component-type="table" data-component-variant="standard" class="w-full overflow-x-auto">
+                <table class="w-full text-left border-collapse">
+                  <thead class="bg-light-surface-container-low border-b border-light-outline-variant">
+                    <tr>
+                      <th scope="col" class="px-3 py-2 text-light-on-surface-variant"><span data-design-text-token="label-md" class="font-body text-label-md">Exec ID</span></th>
+                      <th scope="col" class="px-3 py-2 text-light-on-surface-variant"><span data-design-text-token="label-md" class="font-body text-label-md">Instrument</span></th>
+                      <th scope="col" class="px-3 py-2 text-light-on-surface-variant"><span data-design-text-token="label-md" class="font-body text-label-md">Venue</span></th>
+                      <th scope="col" class="px-3 py-2 text-right text-light-on-surface-variant"><span data-design-text-token="label-md" class="font-body text-label-md">Fill Price</span></th>
+                      <th scope="col" class="px-3 py-2 text-right text-light-on-surface-variant"><span data-design-text-token="label-md" class="font-body text-label-md">Ack Status</span></th>
+                    </tr>
+                  </thead>
+                  <tbody id="executions-tbody" class="divide-y divide-light-outline-variant">
+                    <tr>
+                      <td class="px-3 py-2.5"><span data-design-text-token="mono-sm" class="font-mono text-mono-sm tabular-nums">ACK-94012</span></td>
+                      <td class="px-3 py-2.5"><span data-design-text-token="label-lg" class="font-headline text-label-lg">EUR/USD</span></td>
+                      <td class="px-3 py-2.5"><span data-design-text-token="mono-sm" class="font-mono text-mono-sm">SIM-SANDBOX-01</span></td>
+                      <td class="px-3 py-2.5 text-right"><span data-design-text-token="mono-md" class="font-mono text-mono-md tabular-nums">1.07940</span></td>
+                      <td class="px-3 py-2.5 text-right"><span data-design-text-token="label-sm" class="font-body text-label-sm text-light-primary">Verified Sim Ack</span></td>
+                    </tr>
+                    <tr>
+                      <td class="px-3 py-2.5"><span data-design-text-token="mono-sm" class="font-mono text-mono-sm tabular-nums">ACK-94008</span></td>
+                      <td class="px-3 py-2.5"><span data-design-text-token="label-lg" class="font-headline text-label-lg">XAU/USD</span></td>
+                      <td class="px-3 py-2.5"><span data-design-text-token="mono-sm" class="font-mono text-mono-sm">SIM-SANDBOX-01</span></td>
+                      <td class="px-3 py-2.5 text-right"><span data-design-text-token="mono-md" class="font-mono text-mono-md tabular-nums">2,621.80</span></td>
+                      <td class="px-3 py-2.5 text-right"><span data-design-text-token="label-sm" class="font-body text-label-sm text-light-primary">Verified Sim Ack</span></td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <!-- Right Column: Simulated Order Ticket (3 cols) -->
+      <aside aria-label="Simulated order ticket" class="lg:col-span-3 bg-light-surface-container-lowest border border-light-outline-variant rounded-sm p-gutter-lg flex flex-col gap-gutter-lg">
+        <div class="flex items-center justify-between border-b border-light-outline-variant pb-gutter-md">
+          <div class="flex flex-col">
+            <h2 data-design-text-token="title-md" class="font-headline text-title-md text-light-on-surface">Order Ticket</h2>
+            <span id="ticket-symbol" data-design-text-token="label-sm" class="font-body text-label-sm text-light-on-surface-variant">EUR/USD • Spot FX</span>
+          </div>
+          <span data-design-text-token="label-sm" class="font-body text-label-sm px-2 py-0.5 rounded-sm bg-warning-container text-on-warning-container border border-light-outline-variant">Simulated</span>
+        </div>
+
+        <!-- Side Toggle (Buy vs Sell) -->
+        <div class="grid grid-cols-2 gap-gutter-sm" role="group" aria-label="Order side">
+          <button id="btn-side-buy" type="button" class="p-gutter-md rounded-sm bg-light-primary text-light-on-primary border border-light-primary flex flex-col items-center gap-0.5 transition-colors duration-state-change">
+            <span data-design-text-token="label-sm" class="font-body text-label-sm uppercase">Buy / Long</span>
+            <span id="ticket-ask" data-design-text-token="mono-md" class="font-mono text-mono-md tabular-nums font-bold">1.08426</span>
+          </button>
+          <button id="btn-side-sell" type="button" class="p-gutter-md rounded-sm bg-light-surface-container-low text-light-on-surface border border-light-outline-variant hover:border-light-error flex flex-col items-center gap-0.5 transition-colors duration-state-change">
+            <span data-design-text-token="label-sm" class="font-body text-label-sm uppercase">Sell / Short</span>
+            <span id="ticket-bid" data-design-text-token="mono-md" class="font-mono text-mono-md tabular-nums font-bold">1.08420</span>
+          </button>
+        </div>
+
+        <!-- Order Type -->
+        <div class="flex flex-col gap-1">
+          <span data-design-text-token="label-md" class="font-body text-label-md text-light-on-surface">Execution Type</span>
+          <div class="grid grid-cols-3 gap-1">
+            <button type="button" data-otype="Market" class="otype-btn py-1.5 rounded-sm bg-light-surface-variant text-light-primary border border-light-primary font-body text-label-md">Market</button>
+            <button type="button" data-otype="Limit" class="otype-btn py-1.5 rounded-sm bg-light-surface-container-low text-light-on-surface-variant border border-light-outline-variant font-body text-label-md">Limit</button>
+            <button type="button" data-otype="Stop" class="otype-btn py-1.5 rounded-sm bg-light-surface-container-low text-light-on-surface-variant border border-light-outline-variant font-body text-label-md">Stop</button>
+          </div>
+        </div>
+
+        <!-- Volume Input -->
+        <!-- COMPONENT: input-field-text -->
+        <div class="flex flex-col gap-gutter-sm">
+          <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-1 w-full">
+            <span data-design-text-token="label-md" class="font-body text-label-md text-light-on-surface">Volume (Lots)</span>
+            <input id="order-lots" type="number" step="0.01" min="0.01" value="1.00" aria-describedby="order-lots-hint" class="w-full px-3 py-2 rounded-sm bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-mono text-mono-md tabular-nums focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+            <span id="order-lots-hint" data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">1.00 lot = 100,000 base units</span>
+          </label>
+          <div class="grid grid-cols-4 gap-1">
+            <button type="button" data-lots="0.10" class="lot-preset py-1 rounded-sm bg-light-surface-container-low border border-light-outline-variant font-mono text-mono-sm text-light-on-surface-variant hover:text-light-on-surface">0.10</button>
+            <button type="button" data-lots="0.50" class="lot-preset py-1 rounded-sm bg-light-surface-container-low border border-light-outline-variant font-mono text-mono-sm text-light-on-surface-variant hover:text-light-on-surface">0.50</button>
+            <button type="button" data-lots="1.00" class="lot-preset py-1 rounded-sm bg-light-surface-container-low border border-light-outline-variant font-mono text-mono-sm text-light-on-surface-variant hover:text-light-on-surface">1.00</button>
+            <button type="button" data-lots="2.00" class="lot-preset py-1 rounded-sm bg-light-surface-container-low border border-light-outline-variant font-mono text-mono-sm text-light-on-surface-variant hover:text-light-on-surface">2.00</button>
+          </div>
+        </div>
+
+        <!-- Protective Levels -->
+        <div class="grid grid-cols-2 gap-gutter-sm">
+          <label class="flex flex-col gap-1">
+            <span data-design-text-token="label-sm" class="font-body text-label-sm text-light-on-surface-variant">Stop Loss</span>
+            <input id="order-sl" type="text" placeholder="Optional" class="w-full px-2.5 py-1.5 rounded-sm bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-mono text-mono-sm tabular-nums focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+          </label>
+          <label class="flex flex-col gap-1">
+            <span data-design-text-token="label-sm" class="font-body text-label-sm text-light-on-surface-variant">Take Profit</span>
+            <input id="order-tp" type="text" placeholder="Optional" class="w-full px-2.5 py-1.5 rounded-sm bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-mono text-mono-sm tabular-nums focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+          </label>
+        </div>
+
+        <!-- Transparent Cost & Margin Breakdown -->
+        <div class="p-gutter-md bg-light-surface-container-low border border-light-outline-variant rounded-sm flex flex-col gap-gutter-sm">
+          <div class="flex items-center justify-between">
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Est. Margin (30:1)</span>
+            <span id="ticket-margin" data-design-text-token="mono-sm" class="font-mono text-mono-sm tabular-nums text-light-on-surface">$3,614.20</span>
+          </div>
+          <div class="flex items-center justify-between">
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Quoted Spread</span>
+            <span id="ticket-spread" data-design-text-token="mono-sm" class="font-mono text-mono-sm tabular-nums text-light-on-surface">0.6 pip ($6.00)</span>
+          </div>
+          <div class="flex items-center justify-between">
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Commission</span>
+            <span id="ticket-comm" data-design-text-token="mono-sm" class="font-mono text-mono-sm tabular-nums text-light-on-surface">$3.50</span>
+          </div>
+          <div class="flex items-center justify-between border-t border-light-outline-variant pt-gutter-xs">
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Execution Engine</span>
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface">SIM-SANDBOX-01</span>
+          </div>
+        </div>
+
+        <!-- Primary Submit CTA -->
+        <!-- COMPONENT: button-primary -->
+        <button id="submit-order-btn" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-sm bg-light-primary text-light-on-primary border border-light-primary hover:bg-light-primary-container transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+          <span id="submit-order-label" data-design-text-token="label-lg" class="font-body text-label-lg">Place Simulated Buy Order</span>
+        </button>
+
+        <!-- Order Ack Feedback -->
+        <div id="order-feedback" hidden class="p-gutter-md rounded-sm bg-light-surface-variant border border-light-primary text-light-on-surface">
+          <p id="order-feedback-text" data-design-text-token="body-sm" class="font-body text-body-sm"></p>
+        </div>
+
+        <!-- Compliance Notice -->
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant text-pretty border-t border-light-outline-variant pt-gutter-md">
+          Simulated execution only. Real-money trading is disabled by default until jurisdiction, liquidity, and regulatory approvals are verified.
+        </p>
+      </aside>
+    </main>
+
+  </div>
+
+  <script>
+    (function () {
+      const instruments = [
+        { symbol: 'EUR/USD', cls: 'Spot FX', desc: 'Euro / US Dollar • Deliverable Spot Reference', bid: 1.08420, ask: 1.08426, spread: '0.6 pip', change: '+0.34%', positive: true, size: '100,000 EUR', lev: '30:1 (3.33%)', comm: '$3.50 / lot / side', swap: '-4.20 / +1.85 pts', candles: [1.0812, 1.0818, 1.0809, 1.0821, 1.0826, 1.0820, 1.0831, 1.0838, 1.0834, 1.0840, 1.0836, 1.0842] },
+        { symbol: 'GBP/USD', cls: 'Spot FX', desc: 'British Pound / US Dollar • Deliverable Spot Reference', bid: 1.26815, ask: 1.26824, spread: '0.9 pip', change: '+0.21%', positive: true, size: '100,000 GBP', lev: '30:1 (3.33%)', comm: '$3.50 / lot / side', swap: '-3.10 / +1.10 pts', candles: [1.2650, 1.2656, 1.2662, 1.2658, 1.2665, 1.2671, 1.2668, 1.2675, 1.2679, 1.2674, 1.2680, 1.2681] },
+        { symbol: 'USD/JPY', cls: 'Spot FX', desc: 'US Dollar / Japanese Yen • Deliverable Spot Reference', bid: 154.320, ask: 154.331, spread: '1.1 pip', change: '-0.18%', positive: false, size: '100,000 USD', lev: '30:1 (3.33%)', comm: '$3.50 / lot / side', swap: '+6.40 / -8.90 pts', candles: [154.65, 154.58, 154.61, 154.50, 154.45, 154.48, 154.40, 154.38, 154.42, 154.35, 154.30, 154.32] },
+        { symbol: 'XAU/USD', cls: 'Rolling FX', desc: 'Gold Spot / US Dollar • Rolling Spot FX / CFD', bid: 2642.10, ask: 2642.45, spread: '3.5 ticks', change: '+0.62%', positive: true, size: '100 troy oz', lev: '20:1 (5.00%)', comm: '$4.00 / lot / side', swap: '-12.40 / +3.20 pts', candles: [2625, 2628, 2626, 2631, 2634, 2630, 2635, 2638, 2636, 2640, 2639, 2642] },
+        { symbol: 'ES1!', cls: 'Futures', desc: 'E-mini S&P 500 Futures • Authorized Venue Reference', bid: 5984.25, ask: 5984.50, spread: '0.25 pt', change: '+0.45%', positive: true, size: '$50 × Index', lev: '20:1 (5.00%)', comm: '$2.25 / contract', swap: 'N/A (Dated Expiry)', candles: [5958, 5962, 5960, 5966, 5970, 5968, 5974, 5978, 5975, 5980, 5982, 5984] },
+        { symbol: '6E1!', cls: 'Futures', desc: 'Euro FX Futures • CME Reference Contract', bid: 1.08510, ask: 1.08520, spread: '1.0 tick', change: '+0.31%', positive: true, size: '125,000 EUR', lev: '25:1 (4.00%)', comm: '$2.50 / contract', swap: 'N/A (Dated Expiry)', candles: [1.0820, 1.0825, 1.0822, 1.0830, 1.0834, 1.0831, 1.0839, 1.0844, 1.0841, 1.0847, 1.0849, 1.0851] }
+      ];
+
+      let activeSymbol = 'EUR/USD';
+      let activeFilter = 'ALL';
+      let orderSide = 'BUY';
+      let execCounter = 94013;
+
+      function formatPrice(val, sym) {
+        if (sym.includes('JPY')) return val.toFixed(3);
+        if (sym.includes('XAU') || sym === 'ES1!') return val.toFixed(2);
+        return val.toFixed(5);
+      }
+
+      function renderWatchlist() {
+        const query = (document.getElementById('watchlist-search').value || '').toLowerCase();
+        const container = document.getElementById('watchlist-rows');
+        container.innerHTML = '';
+
+        instruments
+          .filter(item => (activeFilter === 'ALL' || item.cls === activeFilter))
+          .filter(item => item.symbol.toLowerCase().includes(query) || item.cls.toLowerCase().includes(query))
+          .forEach(item => {
+            const isSelected = item.symbol === activeSymbol;
+            const row = document.createElement('button');
+            row.type = 'button';
+            row.className = 'w-full text-left px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-sm transition-colors duration-state-change ' +
+              (isSelected ? 'bg-light-surface-variant border-l-2 border-light-primary' : 'hover:bg-light-surface-container-low');
+
+            row.innerHTML = `
+              <div class="flex flex-col gap-0.5">
+                <span class="font-headline text-label-lg text-light-on-surface">${item.symbol}</span>
+                <span class="font-body text-label-sm text-light-on-surface-variant">${item.cls} • ${item.spread}</span>
+              </div>
+              <div class="flex flex-col items-end gap-0.5">
+                <span class="font-mono text-mono-md tabular-nums text-light-on-surface">${formatPrice(item.bid, item.symbol)}</span>
+                <span class="font-mono text-mono-sm tabular-nums ${item.positive ? 'text-light-primary' : 'text-light-error'}">${item.change}</span>
+              </div>
+            `;
+            row.addEventListener('click', () => selectInstrument(item.symbol));
+            container.appendChild(row);
+          });
+      }
+
+      function renderChart(item) {
+        const svg = document.getElementById('candlestick-svg');
+        const data = item.candles;
+        const min = Math.min(...data) * 0.9992;
+        const max = Math.max(...data) * 1.0008;
+        const range = max - min || 1;
+
+        let html = '';
+        // Horizontal gridlines
+        for (let i = 0; i <= 4; i++) {
+          const y = 20 + (i * 55);
+          const priceVal = max - ((i / 4) * range);
+          html += `<line x1="0" y1="${y}" x2="570" y2="${y}" stroke="#BECABC" stroke-width="1" stroke-dasharray="3,3" />`;
+          html += `<text x="576" y="${y + 4}" fill="#3F493F" font-family="Space Mono, monospace" font-size="11">${formatPrice(priceVal, item.symbol)}</text>`;
+        }
+
+        const step = 44;
+        data.forEach((close, idx) => {
+          const open = idx === 0 ? close * 0.9997 : data[idx - 1];
+          const isUp = close >= open;
+          const high = Math.max(open, close) + range * 0.06;
+          const low = Math.min(open, close) - range * 0.06;
+
+          const yHigh = 20 + ((max - high) / range) * 220;
+          const yLow = 20 + ((max - low) / range) * 220;
+          const yOpen = 20 + ((max - open) / range) * 220;
+          const yClose = 20 + ((max - close) / range) * 220;
+
+          const x = 28 + idx * step;
+          const color = isUp ? '#00652C' : '#BA1A1A';
+          const bodyTop = Math.min(yOpen, yClose);
+          const bodyH = Math.max(Math.abs(yClose - yOpen), 3);
+
+          html += `<line x1="${x}" y1="${yHigh}" x2="${x}" y2="${yLow}" stroke="${color}" stroke-width="1.5" />`;
+          html += `<rect x="${x - 10}" y="${bodyTop}" width="20" height="${bodyH}" fill="${color}" rx="1" />`;
+        });
+
+        svg.innerHTML = html;
+      }
+
+      function selectInstrument(sym) {
+        activeSymbol = sym;
+        const item = instruments.find(i => i.symbol === sym);
+        if (!item) return;
+
+        document.getElementById('active-symbol').textContent = item.symbol;
+        document.getElementById('active-classification').querySelector('span').textContent = item.cls;
+        document.getElementById('active-description').textContent = item.desc;
+        document.getElementById('active-bid').textContent = formatPrice(item.bid, item.symbol);
+        document.getElementById('active-ask').textContent = formatPrice(item.ask, item.symbol);
+
+        const chgEl = document.getElementById('active-change');
+        chgEl.textContent = item.change;
+        chgEl.className = 'font-mono text-mono-md tabular-nums font-bold ' + (item.positive ? 'text-light-primary' : 'text-light-error');
+
+        document.getElementById('ticket-symbol').textContent = `${item.symbol} • ${item.cls}`;
+        document.getElementById('ticket-ask').textContent = formatPrice(item.ask, item.symbol);
+        document.getElementById('ticket-bid').textContent = formatPrice(item.bid, item.symbol);
+        document.getElementById('ticket-spread').textContent = item.spread;
+        document.getElementById('ticket-comm').textContent = item.comm.split(' ')[0];
+
+        document.getElementById('spec-class').textContent = item.cls;
+        document.getElementById('spec-size').textContent = item.size;
+        document.getElementById('spec-leverage').textContent = item.lev;
+        document.getElementById('spec-comm').textContent = item.comm;
+        document.getElementById('spec-swap').textContent = item.swap;
+
+        const lastClose = item.candles[item.candles.length - 1];
+        document.getElementById('ohlc-o').textContent = formatPrice(item.candles[0], item.symbol);
+        document.getElementById('ohlc-h').textContent = formatPrice(Math.max(...item.candles), item.symbol);
+        document.getElementById('ohlc-l').textContent = formatPrice(Math.min(...item.candles), item.symbol);
+        document.getElementById('ohlc-c').textContent = formatPrice(lastClose, item.symbol);
+
+        renderWatchlist();
+        renderChart(item);
+      }
+
+      // Filter chips
+      document.querySelectorAll('.filter-chip').forEach(btn => {
+        btn.addEventListener('click', () => {
+          activeFilter = btn.dataset.filter;
+          document.querySelectorAll('.filter-chip').forEach(b => {
+            const active = b.dataset.filter === activeFilter;
+            b.className = 'filter-chip px-2 py-1 rounded-sm text-label-sm font-body border ' +
+              (active ? 'bg-light-primary text-light-on-primary border-light-primary' : 'bg-light-surface-container-low text-light-on-surface-variant border-light-outline-variant hover:text-light-on-surface');
+          });
+          renderWatchlist();
+        });
+      });
+
+      document.getElementById('watchlist-search').addEventListener('input', renderWatchlist);
+
+      // Chart vs Specs Tabs
+      const tabCharts = document.getElementById('tab-charts');
+      const tabSpecs = document.getElementById('tab-specs');
+      const panelCharts = document.getElementById('panel-charts');
+      const panelSpecs = document.getElementById('panel-specs');
+
+      function switchInstrumentTab(showSpecs) {
+        tabCharts.setAttribute('aria-selected', String(!showSpecs));
+        tabSpecs.setAttribute('aria-selected', String(showSpecs));
+        panelCharts.hidden = showSpecs;
+        panelSpecs.hidden = !showSpecs;
+        tabCharts.className = 'inline-flex items-center gap-1.5 px-3 py-2 border-b-2 transition-colors duration-state-change ' +
+          (!showSpecs ? 'border-light-primary text-light-primary bg-light-surface-container-lowest' : 'border-transparent text-light-on-surface-variant hover:text-light-on-surface');
+        tabSpecs.className = 'inline-flex items-center gap-1.5 px-3 py-2 border-b-2 transition-colors duration-state-change ' +
+          (showSpecs ? 'border-light-primary text-light-primary bg-light-surface-container-lowest' : 'border-transparent text-light-on-surface-variant hover:text-light-on-surface');
+      }
+      tabCharts.addEventListener('click', () => switchInstrumentTab(false));
+      tabSpecs.addEventListener('click', () => switchInstrumentTab(true));
+
+      // Blotter Tabs
+      const blotterTabs = document.querySelectorAll('.blotter-tab');
+      blotterTabs.forEach(tab => {
+        tab.addEventListener('click', () => {
+          blotterTabs.forEach(t => {
+            const isActive = t === tab;
+            t.setAttribute('aria-selected', String(isActive));
+            t.className = 'blotter-tab inline-flex items-center gap-gutter-sm px-3 py-2.5 border-b-2 transition-colors duration-state-change whitespace-nowrap ' +
+              (isActive ? 'border-light-primary text-light-primary bg-light-surface-container-lowest' : 'border-transparent text-light-on-surface-variant hover:text-light-on-surface');
+            const panel = document.getElementById(t.getAttribute('aria-controls'));
+            if (panel) panel.hidden = !isActive;
+          });
+        });
+      });
+
+      // Order Side Toggle
+      const btnBuy = document.getElementById('btn-side-buy');
+      const btnSell = document.getElementById('btn-side-sell');
+      const submitBtn = document.getElementById('submit-order-btn');
+      const submitLabel = document.getElementById('submit-order-label');
+
+      function setSide(side) {
+        orderSide = side;
+        if (side === 'BUY') {
+          btnBuy.className = 'p-gutter-md rounded-sm bg-light-primary text-light-on-primary border border-light-primary flex flex-col items-center gap-0.5 transition-colors duration-state-change';
+          btnSell.className = 'p-gutter-md rounded-sm bg-light-surface-container-low text-light-on-surface border border-light-outline-variant hover:border-light-error flex flex-col items-center gap-0.5 transition-colors duration-state-change';
+          submitBtn.className = 'w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-sm bg-light-primary text-light-on-primary border border-light-primary hover:bg-light-primary-container transition-colors duration-state-change';
+          submitLabel.textContent = 'Place Simulated Buy Order';
+        } else {
+          btnSell.className = 'p-gutter-md rounded-sm bg-light-error text-light-on-error border border-light-error flex flex-col items-center gap-0.5 transition-colors duration-state-change';
+          btnBuy.className = 'p-gutter-md rounded-sm bg-light-surface-container-low text-light-on-surface border border-light-outline-variant hover:border-light-primary flex flex-col items-center gap-0.5 transition-colors duration-state-change';
+          submitBtn.className = 'w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-sm bg-light-error text-light-on-error border border-light-error hover:bg-light-tertiary transition-colors duration-state-change';
+          submitLabel.textContent = 'Place Simulated Sell Order';
+        }
+      }
+      btnBuy.addEventListener('click', () => setSide('BUY'));
+      btnSell.addEventListener('click', () => setSide('SELL'));
+
+      // Lot presets
+      document.querySelectorAll('.lot-preset').forEach(btn => {
+        btn.addEventListener('click', () => {
+          document.getElementById('order-lots').value = btn.dataset.lots;
+        });
+      });
+
+      // Simulated Order Submission
+      submitBtn.addEventListener('click', () => {
+        const item = instruments.find(i => i.symbol === activeSymbol);
+        const lots = parseFloat(document.getElementById('order-lots').value || '1.00').toFixed(2);
+        const fillPrice = orderSide === 'BUY' ? item.ask : item.bid;
+        const formattedFill = formatPrice(fillPrice, item.symbol);
+
+        // Append to Open Positions
+        const posTbody = document.getElementById('positions-tbody');
+        const tr = document.createElement('tr');
+        tr.className = 'hover:bg-light-surface-container-low transition-colors duration-state-change';
+        tr.innerHTML = `
+          <td class="px-3 py-2.5"><span data-design-text-token="label-lg" class="font-headline text-label-lg text-light-on-surface">${item.symbol}</span></td>
+          <td class="px-3 py-2.5"><span data-design-text-token="label-sm" class="font-body text-label-sm ${orderSide === 'BUY' ? 'text-light-primary' : 'text-light-error'}">${orderSide}</span></td>
+          <td class="px-3 py-2.5 text-right"><span data-design-text-token="mono-md" class="font-mono text-mono-md tabular-nums">${lots}</span></td>
+          <td class="px-3 py-2.5 text-right"><span data-design-text-token="mono-md" class="font-mono text-mono-md tabular-nums">${formattedFill}</span></td>
+          <td class="px-3 py-2.5 text-right"><span data-design-text-token="mono-md" class="font-mono text-mono-md tabular-nums">${formattedFill}</span></td>
+          <td class="px-3 py-2.5 text-right"><span data-design-text-token="mono-md" class="font-mono text-mono-md tabular-nums text-light-on-surface">$0.00</span></td>
+        `;
+        posTbody.prepend(tr);
+
+        const posCount = posTbody.querySelectorAll('tr').length;
+        document.getElementById('pos-count-badge').querySelector('span').textContent = String(posCount);
+
+        // Append Execution Report
+        const execId = `ACK-${execCounter++}`;
+        const execTbody = document.getElementById('executions-tbody');
+        const execTr = document.createElement('tr');
+        execTr.innerHTML = `
+          <td class="px-3 py-2.5"><span data-design-text-token="mono-sm" class="font-mono text-mono-sm tabular-nums">${execId}</span></td>
+          <td class="px-3 py-2.5"><span data-design-text-token="label-lg" class="font-headline text-label-lg">${item.symbol}</span></td>
+          <td class="px-3 py-2.5"><span data-design-text-token="mono-sm" class="font-mono text-mono-sm">SIM-SANDBOX-01</span></td>
+          <td class="px-3 py-2.5 text-right"><span data-design-text-token="mono-md" class="font-mono text-mono-md tabular-nums">${formattedFill}</span></td>
+          <td class="px-3 py-2.5 text-right"><span data-design-text-token="label-sm" class="font-body text-label-sm text-light-primary">Verified Sim Ack</span></td>
+        `;
+        execTbody.prepend(execTr);
+
+        const feedback = document.getElementById('order-feedback');
+        document.getElementById('order-feedback-text').textContent =
+          `${execId}: Simulated ${orderSide} ${lots} ${item.symbol} filled at ${formattedFill} via SIM-SANDBOX-01.`;
+        feedback.hidden = false;
+      });
+
+      // Initial render
+      selectInstrument('EUR/USD');
+    })();
+  </script>
+
+
+</body></html>
